@@ -1,0 +1,33 @@
+# Codice di Simone -> rivede Bruna
+/action.yml                         @Br-71
+/.github/workflows/                 @Br-71
+/cicd_hub/workflow_parser.py        @Br-71
+/cicd_hub/scanners.py               @Br-71
+/cicd_hub/static_analysis.py        @Br-71
+/hub/commands.py                    @Br-71
+/tests/fixtures/                    @Br-71
+
+# Codice di Chiara -> rivede Simone
+/cicd_hub/models.py                 @SimDimario
+/cicd_hub/config_smells.py          @SimDimario
+/cicd_hub/gate.py                   @SimDimario
+/cicd_hub/config.py                 @SimDimario
+/cicd_hub/github_api.py             @SimDimario
+/cicd_hub/stats.py                  @SimDimario
+/cicd_hub/process_smells.py         @SimDimario
+/cicd_hub/ai_detect.py              @SimDimario
+/hub/                               @SimDimario
+/Dockerfile                         @SimDimario
+/docker-compose.yml                 @SimDimario
+
+# Codice di Bruna -> rivede Chiara
+/cicd_hub/dependency_smells.py      @chiaracapo22
+/cicd_hub/cli.py                    @chiaracapo22
+/cicd_hub/report.py                 @chiaracapo22
+/cicd_hub/sarif_export.py           @chiaracapo22
+/cicd_hub/native_rules.py           @chiaracapo22
+/cicd_hub/static_practices.py       @chiaracapo22
+/cicd_hub/genai_governance.py       @chiaracapo22
+/cicd_hub/ai.py                     @chiaracapo22
+/hub/llm.py                         @chiaracapo22
+/hub/static/                        @chiaracapo22
